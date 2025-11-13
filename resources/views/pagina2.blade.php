@@ -92,7 +92,7 @@
 
   <h1>⚔️ A Lenda de Orion ⚔️</h1>
 
-  <form method="get">
+  <form method="get" action="combate">
     <button type="submit" name="rodar" class="btn">INICIAR BATALHA</button>
   </form>
 

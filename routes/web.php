@@ -22,3 +22,7 @@ Route::get('/', function () {
 Route::get('/pagina2', function () {
       return view('pagina2');
 });
+
+use App\Http\Controllers\RPGcontroller;
+
+Route::get('/combate', [RPGcontroller::class, 'simularCombate'])->name('combate');

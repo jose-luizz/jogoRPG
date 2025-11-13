@@ -100,7 +100,9 @@
     if (isset($_GET['run'])) {
       include 'jogo.php';
     } else {
-      echo "Clique em 'Rodar simulação' para começar o jogo.";
+      echo "Nas terras esquecidas de Orion, antigas forças despertam das sombras, Heróis e monstros se erguem em busca de poder, glória — e sobrevivência. 
+           O destino do reino será decidido em combate.
+          🌌 Escolha seu herói... e que a lenda comece!";
     }
    ?>
     </div>
